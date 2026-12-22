@@ -3,7 +3,7 @@
 Full technical reference for **QZ: Differential Diagnosis** v1.0: design data, complete day-by-day campaign tables, the 66-asset breakdown, build pipeline, environment variables and verification gates.
 
 - Player overview, installation and quick start: [README](../README.md)
-- Source repository: https://github.com/neck0l/QZ-Differential-Diagnosis
+- Source repository: https://github.com/nekiklokan/QZ-Differential-Diagnosis
 
 ---
 
@@ -272,7 +272,7 @@ What the mod changes in Miami:
 
 ```powershell
 # 0. Get the sources and run everything below from the repository root
-git clone https://github.com/neck0l/QZ-Differential-Diagnosis.git
+git clone https://github.com/nekiklokan/QZ-Differential-Diagnosis.git
 cd QZ-Differential-Diagnosis
 
 # 1. Working directory layout (everything below work/ is gitignored)
